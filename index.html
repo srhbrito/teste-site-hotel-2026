@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<header>
+      
+        <title>Administração do Hotel</title>
+    <link rel=" stylesheet" href="styles.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #333;
+            color: white;
+            padding: 10px 0;
+            text-align: center;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #444;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            padding: 14px 20px;
+            text-decoration: none;
+            text-align: center;
+        }
+
+        nav a:hover {
+            background-color: #575757;
+        }
+
+        section {
+            padding: 20px;
+            margin: 20px;
+            background-color: white;
+            border-radius: 8px;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 6px 0;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        input[type="text"],
+        input[type="password"],
+        input[type="email"],
+        input[type="number"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 5px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            background-color: #333;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background-color: #555;
+        }
+    </style>
+
+</head>
+
+<body>
+    <header>
+        <h1>Administração do Hotel</h1>
+    </header>
+
+    <nav>
+        <a href="#login">Login</a>
+        <a href="#reservas">Reservas</a>
+        <a href="#quartos">Gerenciar Quartos</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+    <section id="login">
+        <h2>Login do Administrador</h2>
+        <form action="#" method="POST">
+            <div class="form-group">
+                <label for="username">Nome de Usuário</label>
+                <input type="text" id="username" name="username" placeholder="Digite seu nome de usuário" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Senha</label>
+                <input type="password" id="password" name="password" placeholder="Digite sua senha" required>
+            </div>
+            <button type="submit">Entrar</button>
+        </form>
+    </section>
+
+    <section id="reservas">
+        <h2>Gerenciar Reservas</h2>
+        <form action="#" method="POST">
+            <div class="form-group">
+                <label for="nome_cliente">Nome do Cliente</label>
+                <input type="text" id="nome_cliente" name="nome_cliente" placeholder="Nome completo do cliente"
+                    required>
+            </div>
+            <div class="form-group">
+                <label for="data_checkin">Data de Check-in</label>
+                <input type="date" id="data_checkin" name="data_checkin" required>
+            </div>
+            <div class="form-group">
+                <label for="data_checkout">Data de Check-out</label>
+                <input type="date" id="data_checkout" name="data_checkout" required>
+            </div>
+            <div class="form-group">
+                <label for="quarto">Escolher Quarto</label>
+                <select id="quarto" name="quarto">
+                    <option value="1">Quarto 1 - Simples</option>
+                    <option value="2">Quarto 2 - Duplo</option>
+                    <option value="3">Quarto 3 - Luxo</option>
+                </select>
+            </div>
+            <button type="submit">Registrar Reserva</button>
+        </form>
+    </section>
+
+    <section id="quartos">
+        <h2>Gerenciar Quartos</h2>
+        <form action="#" method="POST">
+            <div class="form-group">
+                <label for="id_quarto">ID do Quarto</label>
+                <input type="number" id="id_quarto" name="id_quarto" placeholder="ID do quarto" required>
+            </div>
+            <div class="form-group">
+                <label for="status_quarto">Status do Quarto</label>
+                <select id="status_quarto" name="status_quarto">
+                    <option value="disponivel">Disponível</option>
+                    <option value="ocupado">Ocupado</option>
+                    <option value="manutencao">Em Manutenção</option>
+                </select>
+            </div>
+            <button type="submit">Atualizar Status</button>
+        </form>
+    </section>
+
+    <section id="contato">
+        <h2>Contato</h2>
+        <p>Se você tiver alguma dúvida, entre em contato conosco!</p>
+        <form action="#" method="POST">
+            <div class="form-group">
+                <label for="email">Seu E-mail</label>
+                <input type="email" id="email" name="email" placeholder="Seu e-mail" required>
+            </div>
+            <div class="form-group">
+                <label for="mensagem">Mensagem</label>
+                <textarea id="mensagem" name="mensagem" rows="4" placeholder="Sua mensagem" required></textarea>
+            </div>
+            <button type="submit">Enviar Mensagem</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Hotel Administração. Todos os direitos reservados.</p>
+    </footer>, initial-scale=1.0">
+
+</body>
+
+</html>
